@@ -1,0 +1,9 @@
+.streamlit/secrets.toml
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.mov
+*.MOV
+*.mp4
